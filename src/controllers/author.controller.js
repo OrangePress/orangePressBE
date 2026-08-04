@@ -312,8 +312,8 @@ exports.uploadManuscript = async (req, res) => {
               },
 
               finalRecommendation: aiResult.finalRecommendation || {
-                label: "❌ Revisi / Ditolak",
-                decision: "Revisi / Ditolak",
+                label: "⚠ Revisi",
+                decision: "Revisi",
                 reason: "Evaluasi awal belum memenuhi batas minimal.",
               },
 
