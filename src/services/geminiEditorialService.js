@@ -190,8 +190,8 @@ function getFinalRecommendation(score) {
   }
 
   return {
-    label: "❌ Revisi / Ditolak",
-    decision: "Revisi / Ditolak",
+    label: "⚠ Revisi",
+    decision: "Revisi",
     reason:
       "Naskah belum memenuhi ambang batas minimal evaluasi awal sehingga perlu revisi sebelum dilanjutkan.",
   };
